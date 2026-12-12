@@ -187,21 +187,8 @@
         <a href="#faq" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-900 transition">FAQ</a>
       </nav>
 
-      <!-- Right: Proxy/Bypass + Theme Toggle + Mobile Hamburger -->
+      <!-- Right: Theme Toggle + Mobile Hamburger -->
       <div class="flex items-center gap-2">
-        <button
-          id="proxyModalOpenBtn"
-          type="button"
-          title="Bypass CORS & Proxy Settings"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium text-slate-600 dark:text-slate-300 bg-slate-100 hover:bg-slate-200/80 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200/80 dark:border-slate-800 transition"
-        >
-          <span id="proxyActiveDot" class="hidden w-2 h-2 rounded-full bg-emerald-500 shrink-0" title="Custom proxy active"></span>
-          <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-          </svg>
-          <span class="hidden sm:inline">Proxy / Bypass</span>
-        </button>
-
         <button
           id="themeToggle"
           type="button"
@@ -263,8 +250,7 @@
         <a href="#products" class="mobile-nav-link px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">All Tools</a>
         <a href="#features" class="mobile-nav-link px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">Features</a>
         <a href="#faq" class="mobile-nav-link px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">FAQ</a>
-        <button type="button" data-open-proxy-modal class="mobile-nav-link px-3 py-2 rounded-xl text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/50">Proxy / Bypass Settings</button>
-      </div>
+        </div>
     </div>
   </header>
 
@@ -495,11 +481,7 @@
                 <button id="w2tSwitchHtmlBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition">
                   Switch to "Paste HTML"
                 </button>
-                <button type="button" data-open-proxy-modal class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 shadow-sm transition">
-                  Open Proxy / Bypass Settings
-                </button>
-                <span class="text-xs text-rose-600/80 dark:text-rose-400/80">Tip: Use the 1-Click Bookmarklet or your free Cloudflare Worker.</span>
-              </div>
+                </div>
             </div>
           </div>
         </div>
@@ -703,10 +685,7 @@
                 <button id="imgSwitchHtmlBtn" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition">
                   Switch to "Paste HTML"
                 </button>
-                <button type="button" data-open-proxy-modal class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 shadow-sm transition">
-                  Open Proxy / Bypass Settings
-                </button>
-              </div>
+                </div>
             </div>
           </div>
         </div>
@@ -874,8 +853,7 @@
             <!-- Error Banner -->
             <div id="vidError" class="hidden rounded-xl border border-rose-200 dark:border-rose-900/70 bg-rose-50 dark:bg-rose-950/40 p-3.5 text-xs sm:text-sm text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2">
               <span id="vidErrorText"></span>
-              <button type="button" data-open-proxy-modal class="px-3 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 hover:bg-rose-100/50 transition">Proxy / Bypass Settings</button>
-            </div>
+              </div>
 
             <!-- Dynamic Result Card -->
             <div id="vidResultCard" class="hidden rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 p-4 sm:p-5 space-y-4">
@@ -1160,8 +1138,7 @@
 
             <div id="metaError" class="hidden rounded-xl border border-rose-200 dark:border-rose-900/70 bg-rose-50 dark:bg-rose-950/40 p-3.5 text-xs sm:text-sm text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2">
               <span id="metaErrorText"></span>
-              <button type="button" data-open-proxy-modal class="px-3 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 hover:bg-rose-100/50 transition">Proxy / Bypass Settings</button>
-            </div>
+              </div>
           </div>
         </div>
 
@@ -1249,8 +1226,7 @@
 
             <div id="linksError" class="hidden rounded-xl border border-rose-200 dark:border-rose-900/70 bg-rose-50 dark:bg-rose-950/40 p-3.5 text-xs sm:text-sm text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2">
               <span id="linksErrorText"></span>
-              <button type="button" data-open-proxy-modal class="px-3 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 hover:bg-rose-100/50 transition">Proxy / Bypass Settings</button>
-            </div>
+              </div>
           </div>
         </div>
 
@@ -1891,192 +1867,6 @@
     </div>
   </div>
 
-  <!-- Bypass & Proxy Settings Modal -->
-  <div id="proxyModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="proxyModalTitle">
-    <div class="relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
-      <!-- Modal Header -->
-      <div class="px-5 py-4 border-b border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-3">
-        <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
-          </div>
-          <div>
-            <h3 id="proxyModalTitle" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Bypass &amp; Proxy Settings</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Zero-cost ways to bypass strict Cloudflare, CORS, and login-gated websites</p>
-          </div>
-        </div>
-        <button id="proxyModalCloseBtn" type="button" aria-label="Close settings" class="p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-        </button>
-      </div>
-
-      <!-- Modal Sub-tabs -->
-      <div class="px-5 pt-3 border-b border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/40 flex gap-1 overflow-x-auto">
-        <button id="proxyTabCustom" type="button" class="px-3.5 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 border-indigo-600 dark:border-indigo-400 text-indigo-600 dark:text-indigo-400 bg-white dark:bg-slate-900 transition whitespace-nowrap">
-          Custom Proxy / Worker
-        </button>
-        <button id="proxyTabVideoApi" type="button" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium rounded-t-xl border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition whitespace-nowrap">
-          Video API (Cobalt / yt-dlp)
-        </button>
-        <button id="proxyTabBookmarklet" type="button" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium rounded-t-xl border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition whitespace-nowrap">
-          1-Click Bookmarklet
-        </button>
-      </div>
-
-      <!-- Modal Body -->
-      <div class="p-5 overflow-y-auto space-y-5">
-        <!-- Tab 1: Custom Proxy / Cloudflare Worker -->
-        <div id="proxyPanelCustom" class="space-y-4">
-          <div class="space-y-2">
-            <label for="customProxyInput" class="block text-xs font-semibold text-slate-700 dark:text-slate-300">Custom Proxy Endpoint Prefix</label>
-            <input id="customProxyInput" type="url" placeholder="https://proxy.example.com/?url=" class="w-full px-3.5 py-2.5 rounded-xl font-mono text-xs sm:text-sm bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
-            <p class="text-[11px] text-slate-500 dark:text-slate-400">
-              When configured, URLKit prioritizes your private proxy first for both webpage HTML extraction and binary image/ZIP downloads. Stored only in your browser.
-            </p>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2">
-            <button id="saveProxyBtn" type="button" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 shadow-sm transition">Save Proxy</button>
-            <button id="testProxyBtn" type="button" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">Test Proxy</button>
-            <button id="resetProxyBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">Reset</button>
-            <span id="proxyTestStatus" class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1"></span>
-          </div>
-
-          <!-- Collapsible Cloudflare Worker Script -->
-          <details class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/50 overflow-hidden">
-            <summary class="px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200 cursor-pointer select-none hover:bg-slate-100/70 dark:hover:bg-slate-800/40 flex items-center justify-between">
-              <span>Deploy your own FREE Cloudflare Worker proxy (100,000 req/day)</span>
-              <span class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">View 25-line script</span>
-            </summary>
-            <div class="p-4 pt-2 border-t border-slate-200/80 dark:border-slate-800 space-y-3">
-              <div class="flex items-center justify-between gap-2">
-                <p class="text-xs text-slate-600 dark:text-slate-400">Paste this into <strong>dash.cloudflare.com &rarr; Workers &amp; Pages &rarr; Create Worker</strong> and deploy:</p>
-                <button id="copyCfWorkerBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-600 transition shrink-0">Copy Code</button>
-              </div>
-              <pre id="cfWorkerCode" class="p-3.5 rounded-xl bg-slate-900 text-slate-100 font-mono text-[11px] leading-relaxed overflow-x-auto">export default {
-  async fetch(request) {
-    const target = new URL(request.url).searchParams.get('url');
-    if (!target) return new Response('Missing ?url=', { status: 400 });
-    if (request.method === 'OPTIONS') {
-      return new Response(null, { headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET,OPTIONS' } });
-    }
-    try {
-      const resp = await fetch(target, {
-        redirect: 'follow',
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-          'Accept': '*/*',
-          'Accept-Language': 'en-US,en;q=0.9',
-        },
-      });
-      const headers = new Headers(resp.headers);
-      headers.set('Access-Control-Allow-Origin', '*');
-      headers.delete('Content-Security-Policy');
-      headers.delete('X-Frame-Options');
-      return new Response(resp.body, { status: resp.status, headers });
-    } catch (e) {
-      return new Response('Proxy error: ' + e.message, { status: 502, headers: { 'Access-Control-Allow-Origin': '*' } });
-    }
-  },
-};</pre>
-            </div>
-          </details>
-        </div>
-
-        <!-- Tab 2: Video Media API (Cobalt / yt-dlp Worker) -->
-        <div id="proxyPanelVideoApi" class="hidden space-y-4">
-          <div class="rounded-xl p-3.5 bg-amber-50/80 dark:bg-amber-950/40 border border-amber-200/80 dark:border-amber-900/60 space-y-1">
-            <p class="text-xs font-semibold text-amber-900 dark:text-amber-200">Why is a Video API needed for YouTube / Instagram / TikTok?</p>
-            <p class="text-[11px] text-amber-800/90 dark:text-amber-300/90 leading-relaxed">
-              Static sites (like GitHub Pages) run 100% in your browser, where YouTube and social platforms block direct stream downloads via CORS and expiring signatures. Connecting a free self-hosted <strong>Cobalt</strong> or <strong>yt-dlp</strong> worker unlocks real 1-click MP4/MP3 downloads up to 4K.
-            </p>
-          </div>
-
-          <div class="space-y-3">
-            <div>
-              <label for="videoApiUrlInput" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Video Media API Endpoint (Cobalt v10 or Custom yt-dlp)</label>
-              <input id="videoApiUrlInput" type="url" placeholder="https://video-api.example.com" class="w-full px-3.5 py-2.5 rounded-xl font-mono text-xs sm:text-sm bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
-            </div>
-            <div>
-              <label for="videoApiKeyInput" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Optional API Key / Auth Token (if your Cobalt instance requires auth)</label>
-              <input id="videoApiKeyInput" type="password" placeholder="Api-Key or Bearer token (leave blank if public)" class="w-full px-3.5 py-2.5 rounded-xl font-mono text-xs sm:text-sm bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
-            </div>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2">
-            <button id="saveVideoApiBtn" type="button" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 shadow-sm transition">Save Video API</button>
-            <button id="testVideoApiBtn" type="button" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">Test Connection</button>
-            <button id="resetVideoApiBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">Reset</button>
-            <span id="videoApiTestStatus" class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1"></span>
-          </div>
-
-          <!-- Collapsible Self-Hosted yt-dlp FastAPI Worker -->
-          <details class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/50 overflow-hidden">
-            <summary class="px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200 cursor-pointer select-none hover:bg-slate-100/70 dark:hover:bg-slate-800/40 flex items-center justify-between">
-              <span>Deploy your own FREE yt-dlp Video API (Render / Railway / VPS)</span>
-              <span class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">View Python script</span>
-            </summary>
-            <div class="p-4 pt-2 border-t border-slate-200/80 dark:border-slate-800 space-y-3">
-              <div class="flex items-center justify-between gap-2">
-                <p class="text-xs text-slate-600 dark:text-slate-400">Save as <code>main.py</code>, install <code>fastapi uvicorn yt-dlp</code>, and run <code>uvicorn main:app --host 0.0.0.0 --port 8000</code>:</p>
-                <button id="copyYtdlpCodeBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-600 transition shrink-0">Copy Code</button>
-              </div>
-              <pre id="ytdlpWorkerCode" class="p-3.5 rounded-xl bg-slate-900 text-slate-100 font-mono text-[11px] leading-relaxed overflow-x-auto">from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
-import yt_dlp
-
-app = FastAPI()
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-
-class VideoReq(BaseModel):
-    url: str
-    videoQuality: str = "1080"
-    downloadMode: str = "auto"
-
-@app.post("/")
-def extract(req: VideoReq):
-    fmt = "bestaudio/best" if req.downloadMode == "audio" else f"best[height<={req.videoQuality}][ext=mp4]/best[ext=mp4]/best"
-    try:
-        with yt_dlp.YoutubeDL({"format": fmt, "quiet": True, "noplaylist": True}) as ydl:
-            info = ydl.extract_info(req.url, download=False)
-            return {"status": "redirect", "url": info["url"], "filename": f"{info.get('title', 'video')}.{'mp3' if req.downloadMode == 'audio' else 'mp4'}"}
-    except Exception as e:
-        raise HTTPException(status_code=400, detail=str(e))</pre>
-            </div>
-          </details>
-        </div>
-
-        <!-- Tab 3: 1-Click Bypass Bookmarklet -->
-        <div id="proxyPanelBookmarklet" class="hidden space-y-4">
-          <div class="rounded-xl p-4 bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200/80 dark:border-indigo-900/60 space-y-2">
-            <p class="text-xs sm:text-sm font-semibold text-indigo-900 dark:text-indigo-200">Works on Login-Gated, Cloudflare-Protected &amp; JS-Rendered Sites</p>
-            <p class="text-xs text-indigo-800/90 dark:text-indigo-300/90 leading-relaxed">
-              Because this bookmarklet runs directly inside the tab you are already viewing, it captures the fully rendered DOM (including dynamically loaded images and authenticated pages) with zero CORS or bot blocks.
-            </p>
-          </div>
-
-          <div class="flex flex-col sm:flex-row items-center gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-            <a id="bookmarkletLink" href="#" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 shadow-sm cursor-grab active:cursor-grabbing transition whitespace-nowrap">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" /></svg>
-              URLKit Grab Page
-            </a>
-            <div class="text-xs text-slate-600 dark:text-slate-400 text-center sm:text-left">
-              <strong>Drag this button</strong> to your browser's bookmarks bar, or
-              <button id="copyBookmarkletBtn" type="button" class="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">copy bookmarklet code</button>.
-            </div>
-          </div>
-
-          <ol class="space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 list-decimal list-inside">
-            <li>Open any website (even behind a login or strict Cloudflare wall).</li>
-            <li>Click <strong>URLKit Grab Page</strong> in your bookmarks bar to copy the live rendered HTML.</li>
-            <li>Return to URLKit, open <strong>Paste HTML</strong>, and click <strong>Paste from Clipboard &amp; Extract</strong>.</li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- ======================================================================= -->
   <!-- APPLICATION SCRIPT                                                      -->
   <!-- ======================================================================= -->
@@ -2087,26 +1877,15 @@ def extract(req: VideoReq):
       // =======================================================================
       // 1. SHARED UTILITIES (Toast, Copy, Download, URL Normalizer, Proxy Waterfall)
       // =======================================================================
-      const CUSTOM_PROXY_KEY = 'urlkit_custom_proxy';
-      const VIDEO_API_URL_KEY = 'urlkit_video_api_url';
-      const VIDEO_API_TOKEN_KEY = 'urlkit_video_api_token';
+      // Built-in endpoints only. Custom proxy/API settings were removed
+      // so visitors cannot be tricked into pointing tools at a malicious
+      // server, and no API token is ever stored in the browser.
       const DEFAULT_VIDEO_API_URL = 'https://urlkit-video-api.onrender.com';
 
-      function getCustomProxy() {
-        try { return (localStorage.getItem(CUSTOM_PROXY_KEY) || '').trim(); } catch (e) { return ''; }
-      }
+      function getCustomProxy() { return ''; }
 
       function getVideoApiConfig() {
-        try {
-          const savedUrl = (localStorage.getItem(VIDEO_API_URL_KEY) || '').trim();
-          return {
-            url: savedUrl || DEFAULT_VIDEO_API_URL,
-            token: (localStorage.getItem(VIDEO_API_TOKEN_KEY) || '').trim(),
-            isDefault: !savedUrl,
-          };
-        } catch (e) {
-          return { url: DEFAULT_VIDEO_API_URL, token: '', isDefault: true };
-        }
+        return { url: DEFAULT_VIDEO_API_URL, token: '', isDefault: true };
       }
 
       function buildProxyUrl(proxyPrefix, targetUrl) {
@@ -2448,221 +2227,13 @@ def extract(req: VideoReq):
       // Activate default flagship tool (Video Downloader)
       activateTool('video', false);
 
-      // =======================================================================
-      // 2B. BYPASS & PROXY SETTINGS MODAL + BOOKMARKLET
-      // =======================================================================
+      // Proxy/Bypass settings UI removed for safety. Built-in endpoints only.
       let openProxyModalFn = null;
-      (function initProxyModal() {
-        const modal = document.getElementById('proxyModal');
-        const openBtn = document.getElementById('proxyModalOpenBtn');
-        const closeBtn = document.getElementById('proxyModalCloseBtn');
-        const tabCustom = document.getElementById('proxyTabCustom');
-        const tabVideoApi = document.getElementById('proxyTabVideoApi');
-        const tabBookmarklet = document.getElementById('proxyTabBookmarklet');
-        const panelCustom = document.getElementById('proxyPanelCustom');
-        const panelVideoApi = document.getElementById('proxyPanelVideoApi');
-        const panelBookmarklet = document.getElementById('proxyPanelBookmarklet');
-        const input = document.getElementById('customProxyInput');
-        const saveBtn = document.getElementById('saveProxyBtn');
-        const testBtn = document.getElementById('testProxyBtn');
-        const resetBtn = document.getElementById('resetProxyBtn');
-        const statusEl = document.getElementById('proxyTestStatus');
-        const copyWorkerBtn = document.getElementById('copyCfWorkerBtn');
-        const workerCodeEl = document.getElementById('cfWorkerCode');
-        const bookmarkletLink = document.getElementById('bookmarkletLink');
-        const copyBookmarkletBtn = document.getElementById('copyBookmarkletBtn');
-
-        // Video API controls
-        const videoApiInput = document.getElementById('videoApiUrlInput');
-        const videoApiKeyInput = document.getElementById('videoApiKeyInput');
-        const saveVideoApiBtn = document.getElementById('saveVideoApiBtn');
-        const testVideoApiBtn = document.getElementById('testVideoApiBtn');
-        const resetVideoApiBtn = document.getElementById('resetVideoApiBtn');
-        const videoApiStatusEl = document.getElementById('videoApiTestStatus');
-        const copyYtdlpCodeBtn = document.getElementById('copyYtdlpCodeBtn');
-        const ytdlpWorkerCodeEl = document.getElementById('ytdlpWorkerCode');
-
-        // Build 1-click bookmarklet (copies live rendered DOM and displays a clean floating notice)
-        const bookmarkletCode = "javascript:(function(){var h=document.documentElement.outerHTML;function n(m){var d=document.createElement('div');d.textContent=m;d.style.cssText='position:fixed;bottom:20px;right:20px;z-index:2147483647;background:#4f46e5;color:#fff;padding:12px 18px;border-radius:12px;font:600 13px/1.4 system-ui,sans-serif;box-shadow:0 10px 25px rgba(0,0,0,.25)';document.body.appendChild(d);setTimeout(function(){d.remove();},4000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(h).then(function(){n('URLKit: Page HTML copied! Paste it into URLKit Paste HTML tab.');}).catch(function(){fb();});}else{fb();}function fb(){var t=document.createElement('textarea');t.value=h;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();n('URLKit: Page HTML copied! Paste it into URLKit Paste HTML tab.');}})();";
-        bookmarkletLink.setAttribute('href', bookmarkletCode);
-
-        function setModalTab(tab) {
-          const tabs = [
-            { key: 'custom', btn: tabCustom, panel: panelCustom },
-            { key: 'videoApi', btn: tabVideoApi, panel: panelVideoApi },
-            { key: 'bookmarklet', btn: tabBookmarklet, panel: panelBookmarklet },
-          ];
-          const act = ['border-indigo-600', 'dark:border-indigo-400', 'text-indigo-600', 'dark:text-indigo-400', 'bg-white', 'dark:bg-slate-900', 'font-semibold'];
-          const inact = ['border-transparent', 'text-slate-600', 'dark:text-slate-400', 'font-medium'];
-          tabs.forEach(t => {
-            const match = t.key === tab;
-            t.panel.classList.toggle('hidden', !match);
-            if (match) { t.btn.classList.add(...act); t.btn.classList.remove(...inact); }
-            else { t.btn.classList.remove(...act); t.btn.classList.add(...inact); }
-          });
-        }
-
-        function openModal(initialTab = 'custom') {
-          input.value = getCustomProxy();
-          const vCfg = getVideoApiConfig();
-          videoApiInput.value = vCfg.url;
-          videoApiKeyInput.value = vCfg.token;
-          statusEl.textContent = '';
-          videoApiStatusEl.textContent = '';
-          setModalTab(initialTab || 'custom');
-          modal.classList.remove('hidden');
-        }
-        openProxyModalFn = openModal;
-
-        function closeModal() {
-          modal.classList.add('hidden');
-        }
-
-        openBtn.addEventListener('click', () => openModal('custom'));
-        document.querySelectorAll('[data-open-proxy-modal]').forEach(b => b.addEventListener('click', () => openModal('custom')));
-        closeBtn.addEventListener('click', closeModal);
-        modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-        document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal(); });
-
-        tabCustom.addEventListener('click', () => setModalTab('custom'));
-        tabVideoApi.addEventListener('click', () => setModalTab('videoApi'));
-        tabBookmarklet.addEventListener('click', () => setModalTab('bookmarklet'));
-
-        saveBtn.addEventListener('click', () => {
-          const val = (input.value || '').trim();
-          if (val && !/^https?:\/\//i.test(val)) {
-            statusEl.textContent = 'Proxy URL must start with https:// or http://';
-            statusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-            return;
-          }
-          try {
-            if (val) localStorage.setItem(CUSTOM_PROXY_KEY, val);
-            else localStorage.removeItem(CUSTOM_PROXY_KEY);
-          } catch (e) {}
-          updateProxyBadgeUI();
-          statusEl.textContent = val ? 'Saved! Custom proxy is now active.' : 'Custom proxy cleared.';
-          statusEl.className = 'text-xs font-medium text-emerald-600 dark:text-emerald-400';
-          showToast(val ? 'Custom proxy saved!' : 'Custom proxy cleared');
-        });
-
-        testBtn.addEventListener('click', async () => {
-          const val = (input.value || '').trim();
-          if (!val || !/^https?:\/\//i.test(val)) {
-            statusEl.textContent = 'Enter a valid proxy URL first.';
-            statusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-            return;
-          }
-          testBtn.disabled = true;
-          statusEl.textContent = 'Testing proxy against example.com...';
-          statusEl.className = 'text-xs font-medium text-indigo-600 dark:text-indigo-400';
-          try {
-            const res = await fetchWithTimeout(buildProxyUrl(val, 'https://example.com'), {}, 8000);
-            const txt = await res.text();
-            if (res.ok && txt.toLowerCase().includes('example domain')) {
-              statusEl.textContent = 'Success! Proxy responded cleanly.';
-              statusEl.className = 'text-xs font-medium text-emerald-600 dark:text-emerald-400';
-            } else {
-              statusEl.textContent = `Responded (HTTP ${res.status}), check CORS headers.`;
-              statusEl.className = 'text-xs font-medium text-amber-600 dark:text-amber-400';
-            }
-          } catch (err) {
-            statusEl.textContent = 'Test failed (CORS error or unreachable).';
-            statusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-          } finally {
-            testBtn.disabled = false;
-          }
-        });
-
-        resetBtn.addEventListener('click', () => {
-          input.value = '';
-          try { localStorage.removeItem(CUSTOM_PROXY_KEY); } catch (e) {}
-          updateProxyBadgeUI();
-          statusEl.textContent = 'Reset to built-in multi-proxy waterfall.';
-          statusEl.className = 'text-xs font-medium text-slate-500 dark:text-slate-400';
-          showToast('Proxy settings reset');
-        });
-
-        copyWorkerBtn.addEventListener('click', () => {
-          copyTextToClipboard(workerCodeEl.textContent || '');
-          showToast('Cloudflare Worker code copied!');
-        });
-
-        copyBookmarkletBtn.addEventListener('click', () => {
-          copyTextToClipboard(bookmarkletCode);
-          showToast('Bookmarklet code copied!');
-        });
-
-        // Video Media API Save / Test / Reset
-        saveVideoApiBtn.addEventListener('click', () => {
-          const val = (videoApiInput.value || '').trim().replace(/\/+$/, '');
-          const tok = (videoApiKeyInput.value || '').trim();
-          if (val && !/^https?:\/\//i.test(val)) {
-            videoApiStatusEl.textContent = 'Endpoint URL must start with https:// or http://';
-            videoApiStatusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-            return;
-          }
-          try {
-            if (val) localStorage.setItem(VIDEO_API_URL_KEY, val);
-            else localStorage.removeItem(VIDEO_API_URL_KEY);
-            if (tok) localStorage.setItem(VIDEO_API_TOKEN_KEY, tok);
-            else localStorage.removeItem(VIDEO_API_TOKEN_KEY);
-          } catch (e) {}
-          updateProxyBadgeUI();
-          videoApiStatusEl.textContent = val ? 'Saved! Video Media API is now active.' : 'Video API cleared.';
-          videoApiStatusEl.className = 'text-xs font-medium text-emerald-600 dark:text-emerald-400';
-          showToast(val ? 'Video API saved!' : 'Video API cleared');
-        });
-
-        testVideoApiBtn.addEventListener('click', async () => {
-          const val = (videoApiInput.value || '').trim().replace(/\/+$/, '');
-          const tok = (videoApiKeyInput.value || '').trim();
-          if (!val || !/^https?:\/\//i.test(val)) {
-            videoApiStatusEl.textContent = 'Enter a valid endpoint URL first.';
-            videoApiStatusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-            return;
-          }
-          testVideoApiBtn.disabled = true;
-          videoApiStatusEl.textContent = 'Testing endpoint (may take ~30s if waking up)...';
-          videoApiStatusEl.className = 'text-xs font-medium text-indigo-600 dark:text-indigo-400';
-          try {
-            const headers = { 'Accept': 'application/json' };
-            if (tok) headers['Authorization'] = tok.includes(' ') ? tok : `Api-Key ${tok}`;
-            const res = await fetchWithTimeout(val, { method: 'GET', headers }, 45000);
-            if (res.ok || res.status === 405) {
-              videoApiStatusEl.textContent = 'Connected! Endpoint is reachable.';
-              videoApiStatusEl.className = 'text-xs font-medium text-emerald-600 dark:text-emerald-400';
-            } else {
-              videoApiStatusEl.textContent = `Server responded with HTTP ${res.status}.`;
-              videoApiStatusEl.className = 'text-xs font-medium text-amber-600 dark:text-amber-400';
-            }
-          } catch (err) {
-            videoApiStatusEl.textContent = 'Connection failed (CORS or unreachable).';
-            videoApiStatusEl.className = 'text-xs font-medium text-rose-600 dark:text-rose-400';
-          } finally {
-            testVideoApiBtn.disabled = false;
-          }
-        });
-
-        resetVideoApiBtn.addEventListener('click', () => {
-          videoApiInput.value = DEFAULT_VIDEO_API_URL;
-          videoApiKeyInput.value = '';
-          try {
-            localStorage.removeItem(VIDEO_API_URL_KEY);
-            localStorage.removeItem(VIDEO_API_TOKEN_KEY);
-          } catch (e) {}
-          updateProxyBadgeUI();
-          videoApiStatusEl.textContent = 'Reset to built-in URLKit Render Video API.';
-          videoApiStatusEl.className = 'text-xs font-medium text-slate-500 dark:text-slate-400';
-          showToast('Reset to default Video API');
-        });
-
-        copyYtdlpCodeBtn.addEventListener('click', () => {
-          copyTextToClipboard(ytdlpWorkerCodeEl.textContent || '');
-          showToast('Python yt-dlp API code copied!');
-        });
-
-        updateProxyBadgeUI();
-      })();
+      try {
+        localStorage.removeItem('urlkit_custom_proxy');
+        localStorage.removeItem('urlkit_video_api_url');
+        localStorage.removeItem('urlkit_video_api_token');
+      } catch (e) {}
 
       // =======================================================================
       // 3. TOOL 1: WEB TO TEXT (FLAGSHIP)
@@ -4340,6 +3911,7 @@ def extract(req: VideoReq):
                   if (!res.ok || !dlUrl) {
                     throw new Error(data.detail || (data.error && data.error.code) || `HTTP ${res.status}`);
                   }
+                  if (!/^https:\/\//i.test(dlUrl)) throw new Error('Server returned an unsafe download link.');
                   const outName = data.filename || `${safeSlug}-${videoQuality}.${isAudio ? 'mp3' : 'mp4'}`;
                   window.open(dlUrl, '_blank', 'noopener,noreferrer');
                   showToast(`Download started: ${outName}`);
