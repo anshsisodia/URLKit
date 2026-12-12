@@ -117,19 +117,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
               </div>
             </button>
 
-            <button type="button" data-launch-tool="video" class="w-full text-left flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition group">
-              <span class="w-8 h-8 rounded-lg bg-red-50 dark:bg-red-950/60 text-red-600 dark:text-red-400 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              </span>
-              <div class="min-w-0">
-                <div class="flex items-center gap-1.5">
-                  <span class="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Video Downloader</span>
-                  <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/70 dark:text-emerald-300">NEW</span>
-                </div>
-                <p class="text-xs text-slate-500 dark:text-slate-400 truncate">Download videos, Reels, Shorts &amp; MP3</p>
-              </div>
-            </button>
-
             <button type="button" data-launch-tool="meta" class="w-full text-left flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition group">
               <span class="w-8 h-8 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
@@ -237,10 +224,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
           <button type="button" data-launch-tool="images" class="mobile-nav-link text-left px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 flex items-center justify-between">
             <span>Image Extractor</span>
           </button>
-          <button type="button" data-launch-tool="video" class="mobile-nav-link text-left px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 flex items-center justify-between">
-            <span>Video Downloader</span>
-            <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/70 dark:text-emerald-300">NEW</span>
-          </button>
           <button type="button" data-launch-tool="meta" class="mobile-nav-link text-left px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Meta &amp; OG Preview</button>
           <button type="button" data-launch-tool="links" class="mobile-nav-link text-left px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Link Extractor</button>
           <button type="button" data-launch-tool="cleaner" class="mobile-nav-link text-left px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">URL Cleaner &amp; UTM</button>
@@ -308,17 +291,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             class="tool-tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition whitespace-nowrap"
           >
             <span>Image Extractor</span>
-          </button>
-
-          <button
-            type="button"
-            role="tab"
-            data-tool-tab="video"
-            aria-selected="true"
-            class="tool-tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap"
-          >
-            <span>Video Downloader</span>
-            <span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/80 dark:text-emerald-200">NEW</span>
           </button>
 
           <button
@@ -811,327 +783,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-1.5">
             <h3 class="text-sm font-bold text-slate-900 dark:text-white">Easy Download</h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Download individual images, pack selected images into a single ZIP archive, or copy all URLs.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- =================================================================== -->
-      <!-- TOOL 2B (NEW): VIDEO DOWNLOADER                                     -->
-      <!-- =================================================================== -->
-      <div id="tool-video" class="tool-panel hidden space-y-8">
-        <!-- Main Video Downloader Workspace Card -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm overflow-hidden">
-          <!-- Header with Multilingual Selector -->
-          <div class="px-4 sm:px-6 pt-5 pb-4 border-b border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <div class="flex items-center gap-2 flex-wrap">
-                <h2 id="vidHeroTitle" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">All-in-One Online Video Downloader</h2>
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-300">NEW</span>
-                <span id="vidModeBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-100 text-indigo-700 dark:bg-indigo-900/60 dark:text-indigo-300"></span>
-              </div>
-              <p id="vidHeroSubtitle" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                Download videos, audio, reels, shorts, and photos in MP4 or MP3 up to 4K—fast and free.
-              </p>
-            </div>
-            <!-- Multilingual Experience Selector -->
-            <div class="flex items-center gap-2 shrink-0">
-              <label for="vidLangSelect" class="text-xs font-medium text-slate-500 dark:text-slate-400">Language:</label>
-              <select id="vidLangSelect" class="px-2.5 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
-                <option value="en">English</option>
-                <option value="hi">हिन्दी (Hindi)</option>
-                <option value="es">Español (Spanish)</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="p-4 sm:p-6 space-y-4">
-            <!-- URL Input Bar -->
-            <div class="flex flex-col sm:flex-row gap-2.5">
-              <div class="relative flex-1 flex items-center">
-                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                </div>
-                <input id="vidUrlInput" type="url" inputmode="url" placeholder="Paste YouTube, Instagram, TikTok, Facebook, or direct MP4 link..." class="w-full pl-10 pr-20 py-3 rounded-xl text-sm sm:text-base bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 transition" />
-                <button id="vidPasteBtn" type="button" class="absolute right-2 px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 bg-slate-200/80 hover:bg-slate-300/80 dark:bg-slate-800 dark:hover:bg-slate-700 transition">Paste</button>
-              </div>
-              <button id="vidAnalyzeBtn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm sm:text-base font-semibold text-white bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 dark:bg-indigo-500 dark:hover:bg-indigo-600 shadow-sm disabled:opacity-60 transition whitespace-nowrap">
-                <span id="vidAnalyzeBtnLabel">Download</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
-              </button>
-            </div>
-
-            <!-- Format Quick Selector & Sample Pills -->
-            <div class="flex flex-wrap items-center justify-between gap-2.5">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Try sample:</span>
-                <button type="button" data-vid-sample="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" class="vid-sample-pill px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200/80 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/60 dark:text-emerald-300 dark:border-emerald-800/70 transition">Direct MP4 Video</button>
-                <button type="button" data-vid-sample="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="vid-sample-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 hover:border-indigo-200 dark:bg-slate-800 dark:hover:bg-indigo-950/60 dark:text-slate-300 dark:hover:text-indigo-300 dark:border-slate-700 transition">YouTube Video</button>
-                <button type="button" data-vid-sample="https://www.instagram.com/reel/C8exampleReel/" class="vid-sample-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 hover:border-indigo-200 dark:bg-slate-800 dark:hover:bg-indigo-950/60 dark:text-slate-300 dark:hover:text-indigo-300 dark:border-slate-700 transition">Instagram Reel</button>
-              </div>
-              <div class="inline-flex p-0.5 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                <button type="button" data-vid-format="mp4" class="vid-fmt-btn px-3 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm transition">MP4 Video</button>
-                <button type="button" data-vid-format="mp3" class="vid-fmt-btn px-3 py-1 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-400 transition">MP3 Audio</button>
-              </div>
-            </div>
-
-            <!-- Loading Banner -->
-            <div id="vidLoading" class="hidden rounded-xl border border-indigo-200/80 dark:border-indigo-900/60 bg-indigo-50/70 dark:bg-indigo-950/40 px-4 py-3 flex items-center gap-3">
-              <svg class="w-5 h-5 text-indigo-600 dark:text-indigo-400 animate-spin shrink-0" fill="none" viewBox="0 0 24 24">
-                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-              </svg>
-              <span id="vidLoadingText" class="text-sm font-medium text-indigo-900 dark:text-indigo-200">Analyzing video link...</span>
-            </div>
-
-            <!-- Error Banner -->
-            <div id="vidError" class="hidden rounded-xl border border-rose-200 dark:border-rose-900/70 bg-rose-50 dark:bg-rose-950/40 p-3.5 text-xs sm:text-sm text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2">
-              <span id="vidErrorText"></span>
-              </div>
-
-            <!-- Dynamic Result Card -->
-            <div id="vidResultCard" class="hidden rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 p-4 sm:p-5 space-y-4">
-              <div class="flex flex-col md:flex-row gap-4">
-                <!-- Thumbnail or Live Video Preview -->
-                <div id="vidPreviewWrap" class="w-full md:w-64 shrink-0 rounded-xl overflow-hidden bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center aspect-video relative">
-                  <img id="vidThumbImg" src="" alt="Video thumbnail" class="w-full h-full object-cover hidden" />
-                  <video id="vidLivePlayer" controls playsinline class="w-full h-full object-contain hidden"></video>
-                  <span id="vidPlatformPill" class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-slate-950/80 text-white backdrop-blur-sm">Video</span>
-                </div>
-                <!-- Video Info -->
-                <div class="flex-1 min-w-0 flex flex-col justify-between gap-3">
-                  <div class="space-y-1.5">
-                    <h3 id="vidResultTitle" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white line-clamp-2"></h3>
-                    <p id="vidResultMeta" class="text-xs text-slate-500 dark:text-slate-400 truncate"></p>
-                    <p id="vidResultNote" class="text-xs text-indigo-700 dark:text-indigo-300 bg-indigo-50/80 dark:bg-indigo-950/50 border border-indigo-200/70 dark:border-indigo-800/70 rounded-lg px-3 py-2 hidden"></p>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-2">
-                    <button id="vidCopyUrlBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition">Copy Source Link</button>
-                    <button id="vidDownloadThumbBtn" type="button" class="hidden px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition">Download Thumbnail (JPG)</button>
-                    <button id="vidResetBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400 transition">Clear</button>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Quality & Format Download Options -->
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Available Formats &amp; Qualities</h4>
-                  <span id="vidFormatCount" class="text-xs text-slate-500 dark:text-slate-400"></span>
-                </div>
-                <div id="vidQualityList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- =============================================================== -->
-        <!-- SECTION A: WHY MILLIONS CHOOSE FOR VIDEO DOWNLOADS (6 CARDS)    -->
-        <!-- =============================================================== -->
-        <div class="space-y-5">
-          <div class="text-center max-w-2xl mx-auto space-y-1.5">
-            <span class="text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Fast &amp; Reliable</span>
-            <h3 id="vidWhyTitle" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Why Choose URLKit for Video Downloads</h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-              URLKit helps you download videos, audio, reels, shorts, and photos in a few clicks. Built for speed, privacy, and smooth use across mobile and desktop browsers.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Instant Link Analysis</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Paste a link and get results in seconds&mdash;often faster than other downloaders.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Works on Any Device</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Download seamlessly on mobile, tablet, or desktop&mdash;no extra apps needed.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Wide Platform Support</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Supports YouTube, TikTok, Instagram, Facebook, Pinterest, Reddit, Threads, Dailymotion, and more.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Flexible Quality Choices</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Pick the quality you want&mdash;from 144p up to 1080p+ (4K) when available.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-purple-50 dark:bg-purple-950/60 text-purple-600 dark:text-purple-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Multilingual Experience</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Use URLKit Video Downloader in multiple languages, including English, Spanish, Hindi, and more.</p>
-            </div>
-
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
-              <div class="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
-              </div>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Privacy-First by Design</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Your privacy matters. Most processing happens locally in your browser; webpage fetching and video downloads use our own API server. We do not store your links or files.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- =============================================================== -->
-        <!-- SECTION B: HOW TO DOWNLOAD A VIDEO ONLINE IN 5 SIMPLE STEPS     -->
-        <!-- =============================================================== -->
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm p-5 sm:p-7 space-y-5">
-          <div class="text-center max-w-2xl mx-auto space-y-1.5">
-            <h3 id="vidStepsTitle" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">How to Download a Video Online in 5 Simple Steps</h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-              Whether you want to save a YouTube video, an Instagram Reel, or a TikTok clip, follow these steps to turn any supported link into an MP4 or MP3 download.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 space-y-2">
-              <span class="w-7 h-7 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">1</span>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Copy the Video Link</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Find your video on YouTube, TikTok, Instagram, or Facebook. Tap &ldquo;Share&rdquo; (or ⋮/•••), then choose &ldquo;Copy link&rdquo;.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 space-y-2">
-              <span class="w-7 h-7 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">2</span>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Open URLKit</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Open your browser on phone or desktop and visit URLKit Video Downloader.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 space-y-2">
-              <span class="w-7 h-7 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">3</span>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Paste Your Link</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Paste the copied video URL into the search box at the top of this page.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 space-y-2">
-              <span class="w-7 h-7 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">4</span>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Choose Format &amp; Quality</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Click &ldquo;Download&rdquo;, then choose your format (MP4/MP3) and quality (up to 4K, depending on the source). Please only download content you own or have permission to download.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 space-y-2">
-              <span class="w-7 h-7 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">5</span>
-              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Download and Save</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Select an option and your download will start automatically. Find it in your device&rsquo;s &ldquo;Downloads&rdquo; folder.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- =============================================================== -->
-        <!-- SECTION C: SUPPORT THE MOST POPULAR PLATFORMS + SUB-TOOLS       -->
-        <!-- =============================================================== -->
-        <div class="space-y-5">
-          <div class="text-center space-y-2">
-            <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Support the Most Popular Platforms</h3>
-            <div class="flex flex-wrap justify-center gap-2 pt-1">
-              <button type="button" data-vid-preset="Facebook Video" data-vid-placeholder="https://www.facebook.com/watch/?v=..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400 text-slate-800 dark:text-slate-200 shadow-sm transition">Facebook</button>
-              <button type="button" data-vid-preset="Instagram Video" data-vid-placeholder="https://www.instagram.com/reel/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-pink-400 text-slate-800 dark:text-slate-200 shadow-sm transition">Instagram</button>
-              <button type="button" data-vid-preset="YouTube Video" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-red-400 text-slate-800 dark:text-slate-200 shadow-sm transition">YouTube</button>
-              <button type="button" data-vid-preset="TikTok Video" data-vid-placeholder="https://www.tiktok.com/@user/video/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-slate-400 text-slate-800 dark:text-slate-200 shadow-sm transition">TikTok</button>
-              <button type="button" data-vid-preset="Pinterest Video" data-vid-placeholder="https://www.pinterest.com/pin/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-rose-400 text-slate-800 dark:text-slate-200 shadow-sm transition">Pinterest</button>
-              <button type="button" data-vid-preset="Reddit Video" data-vid-placeholder="https://www.reddit.com/r/videos/comments/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-orange-400 text-slate-800 dark:text-slate-200 shadow-sm transition">Reddit</button>
-              <button type="button" data-vid-preset="Threads Video" data-vid-placeholder="https://www.threads.net/@user/post/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-slate-500 text-slate-800 dark:text-slate-200 shadow-sm transition">Threads</button>
-              <button type="button" data-vid-preset="Dailymotion Video" data-vid-placeholder="https://www.dailymotion.com/video/..." class="vid-preset-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 text-slate-800 dark:text-slate-200 shadow-sm transition">Dailymotion</button>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            <!-- YouTube Downloader Suite -->
-            <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
-              <div class="flex items-start gap-3">
-                <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/60 text-red-600 dark:text-red-400 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-slate-900 dark:text-white">YouTube Downloader</h4>
-                  <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Supports downloading videos, MP4, MP3, music, and Shorts from YouTube.</p>
-                </div>
-              </div>
-              <div class="flex flex-wrap gap-2">
-                <button type="button" data-vid-preset="YouTube Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Downloader</button>
-                <button type="button" data-vid-preset="YouTube Video Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Video Downloader</button>
-                <button type="button" data-vid-preset="YouTube Audio Downloader" data-vid-fmt="mp3" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Audio Downloader</button>
-                <button type="button" data-vid-preset="YouTube Song Downloader" data-vid-fmt="mp3" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Song Downloader</button>
-                <button type="button" data-vid-preset="YouTube Music Downloader" data-vid-fmt="mp3" data-vid-placeholder="https://music.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Music Downloader</button>
-                <button type="button" data-vid-preset="YouTube to MP3" data-vid-fmt="mp3" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube to MP3</button>
-                <button type="button" data-vid-preset="YouTube to MP4" data-vid-fmt="mp4" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube to MP4</button>
-                <button type="button" data-vid-preset="YouTube Shorts Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.youtube.com/shorts/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Shorts Video Downloader</button>
-                <button type="button" data-vid-preset="YouTube Movies Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.youtube.com/watch?v=..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 dark:bg-slate-800 dark:hover:bg-red-950/50 dark:text-slate-300 dark:hover:text-red-300 transition">YouTube Movies Downloader</button>
-              </div>
-            </div>
-
-            <!-- Instagram Downloader Suite -->
-            <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
-              <div class="flex items-start gap-3">
-                <div class="w-10 h-10 rounded-xl bg-pink-50 dark:bg-pink-950/60 text-pink-600 dark:text-pink-400 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-slate-900 dark:text-white">Instagram Downloader</h4>
-                  <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Supports downloading videos, photos, reels, stories, carousels, and profiles from Instagram.</p>
-                </div>
-              </div>
-              <div class="flex flex-wrap gap-2">
-                <button type="button" data-vid-preset="Instagram Video Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/p/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Video Downloader</button>
-                <button type="button" data-vid-preset="Instagram Reels Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/reel/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Reels Downloader</button>
-                <button type="button" data-vid-preset="Instagram Photo Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/p/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Photo Downloader</button>
-                <button type="button" data-vid-preset="Instagram Story Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/stories/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Story Downloader</button>
-                <button type="button" data-vid-preset="Instagram Carousel Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/p/..." class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Carousel Downloader</button>
-                <button type="button" data-vid-preset="Instagram Profile Downloader" data-vid-fmt="mp4" data-vid-placeholder="https://www.instagram.com/username/" class="vid-preset-pill px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-700 dark:bg-slate-800 dark:hover:bg-pink-950/50 dark:text-slate-300 dark:hover:text-pink-300 transition">Instagram Profile Downloader</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- =============================================================== -->
-        <!-- SECTION D: DOWNLOAD VIDEOS IN ANY BROWSER (ILLUSTRATION CARD)   -->
-        <!-- =============================================================== -->
-        <div class="rounded-2xl bg-gradient-to-br from-indigo-50/80 via-white to-slate-50 dark:from-indigo-950/30 dark:via-slate-900 dark:to-slate-950 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-          <div class="md:col-span-7 space-y-3">
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-100 text-indigo-700 dark:bg-indigo-900/60 dark:text-indigo-300">Cross-Browser Ready</span>
-            <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Download Videos in Any Browser</h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              URLKit runs smoothly in today&rsquo;s most popular browsers&mdash;<strong>Chrome, Firefox, Safari, Opera</strong>, and other Chromium-based options. Use the browser you already trust and get a fast, stable download experience on desktop or mobile.
-            </p>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Save videos in the best quality available. Choose from multiple resolutions, from <strong>SD</strong> to <strong>Full HD</strong> and up to <strong>4K</strong> when the source supports it&mdash;so high-resolution uploads stay sharp and clear for offline viewing.
-            </p>
-          </div>
-          <!-- Clean Vector Illustration: Browsers + 4K / HD / SD Badges -->
-          <div class="md:col-span-5 flex flex-col items-center justify-center p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-4">
-            <div class="flex items-center gap-2.5">
-              <span class="px-3 py-1 rounded-lg text-xs font-extrabold bg-indigo-600 text-white shadow-sm">4K UHD</span>
-              <span class="px-3 py-1 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-sm">1080p HD</span>
-              <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SD / MP3</span>
-            </div>
-            <div class="grid grid-cols-4 gap-3 w-full max-w-xs text-center">
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                <div class="w-7 h-7 mx-auto rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center font-bold text-xs">C</div>
-                <span class="block mt-1 text-[10px] font-medium text-slate-600 dark:text-slate-400">Chrome</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                <div class="w-7 h-7 mx-auto rounded-full bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 flex items-center justify-center font-bold text-xs">F</div>
-                <span class="block mt-1 text-[10px] font-medium text-slate-600 dark:text-slate-400">Firefox</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                <div class="w-7 h-7 mx-auto rounded-full bg-sky-100 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center font-bold text-xs">S</div>
-                <span class="block mt-1 text-[10px] font-medium text-slate-600 dark:text-slate-400">Safari</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                <div class="w-7 h-7 mx-auto rounded-full bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold text-xs">O</div>
-                <span class="block mt-1 text-[10px] font-medium text-slate-600 dark:text-slate-400">Opera</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -1689,23 +1340,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             </button>
           </div>
 
-          <!-- Product Card 2B (NEW): Video Downloader -->
-          <div class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-indigo-300 dark:hover:border-indigo-700 transition flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/60 text-red-600 dark:text-red-400 flex items-center justify-center">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                </div>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">Video &bull; NEW</span>
-              </div>
-              <h3 class="text-base font-bold text-slate-900 dark:text-white">Video Downloader</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Save videos, Reels, Shorts, and MP3 audio from YouTube, Instagram, TikTok, Facebook &amp; direct links up to 4K.</p>
-            </div>
-            <button type="button" data-launch-tool="video" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 group-hover:gap-2.5 transition-all">
-              <span>Open Tool</span><span aria-hidden="true">&rarr;</span>
-            </button>
-          </div>
-
           <!-- Product Card 2C: Meta & OG Preview -->
           <div class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-indigo-300 dark:hover:border-indigo-700 transition flex flex-col justify-between space-y-5">
             <div class="space-y-3">
@@ -1852,34 +1486,16 @@ https://github.com/nodeca/pako/blob/main/LICENSE
           <!-- FAQ Filter Tabs -->
           <div class="inline-flex flex-wrap items-center justify-center gap-1 p-1 rounded-xl bg-slate-200/70 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
             <button type="button" data-faq-filter="all" class="faq-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-300 shadow-sm transition">All</button>
-            <button type="button" data-faq-filter="video" class="faq-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition">Video Downloader</button>
+            
             <button type="button" data-faq-filter="images" class="faq-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition">Image Extractor</button>
             <button type="button" data-faq-filter="general" class="faq-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition">General</button>
           </div>
         </div>
 
         <div class="space-y-3" id="faqAccordion">
-          <!-- Video Downloader FAQ 1 -->
-          <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 overflow-hidden" data-faq-cat="video">
-            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-slate-900 dark:text-white" aria-expanded="false">
-              <span>Which platforms and qualities does URLKit Video Downloader support?</span>
-              <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-            </button>
-            <div class="faq-panel hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              URLKit Video Downloader supports YouTube (Videos, Shorts, Music, MP3/MP4), Instagram (Reels, Stories, Photos, Carousels), TikTok, Facebook, Pinterest, Reddit, Threads, Dailymotion, and direct MP4/WebM/MP3 media links with flexible quality options from 144p up to 1080p Full HD and 4K.
-            </div>
-          </div>
+          
 
-          <!-- Video Downloader FAQ 2 -->
-          <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 overflow-hidden" data-faq-cat="video">
-            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-slate-900 dark:text-white" aria-expanded="false">
-              <span>Does Video Downloader work on mobile browsers without installing an app?</span>
-              <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-            </button>
-            <div class="faq-panel hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Yes! It works smoothly in Chrome, Safari, Firefox, Opera, and other modern browsers on Android, iOS, tablet, and desktop—no extra apps or extensions required.
-            </div>
-          </div>
+          
 
           <!-- Image Extractor FAQ 1 -->
           <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 overflow-hidden" data-faq-cat="images">
@@ -1998,7 +1614,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
           <ul class="grid grid-cols-2 gap-2 text-xs sm:text-sm">
             <li><button type="button" data-launch-tool="web2text" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Web to Text</button></li>
             <li><button type="button" data-launch-tool="images" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Image Extractor</button></li>
-            <li><button type="button" data-launch-tool="video" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Video Downloader</button></li>
+            
             <li><button type="button" data-launch-tool="meta" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Meta &amp; OG Preview</button></li>
             <li><button type="button" data-launch-tool="links" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Link Extractor</button></li>
             <li><button type="button" data-launch-tool="cleaner" class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">URL Cleaner &amp; UTM</button></li>
@@ -3827,6 +3443,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       // 3C. TOOL 2B (NEW): VIDEO DOWNLOADER
       // =======================================================================
       (function initVideoDownloader() {
+        if (!document.getElementById('vidUrlInput')) return; // hidden until YouTube/Instagram verified
         const el = {
           langSelect: document.getElementById('vidLangSelect'),
           heroTitle: document.getElementById('vidHeroTitle'),
@@ -5260,7 +4877,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       (function () {
         const params = new URLSearchParams(location.search);
         const wanted = params.get('tool') || location.hash.replace('#', '');
-        if (wanted && document.getElementById('tool-' + wanted)) {
+        if (wanted && wanted !== 'video' && document.getElementById('tool-' + wanted)) {
           activateTool(wanted, false);
         }
         document.querySelectorAll('.tool-tab-btn').forEach((btn) => {
