@@ -4333,7 +4333,7 @@ def extract(req: VideoReq):
                       audioFormat: 'mp3',
                       audioBitrate: opt.quality.includes('320') ? '320' : '128',
                     }),
-                  }, 60000);
+                  }, 120000);
 
                   const data = await res.json();
                   const dlUrl = data.url || data.download_url || (data.picker && data.picker[0] && data.picker[0].url);
@@ -4344,7 +4344,8 @@ def extract(req: VideoReq):
                   window.open(dlUrl, '_blank', 'noopener,noreferrer');
                   showToast(`Download started: ${outName}`);
                 } catch (err) {
-                  el.resultNote.innerHTML = `Video API request failed (<strong>${escapeHtml(err.message)}</strong>). Check your endpoint in <button type="button" class="underline font-semibold" id="vidInlineApiBtn">Video API Settings</button>.`;
+                  showToast('Download failed — please try again');
+                  el.resultNote.innerHTML = `<strong>${escapeHtml(err.message)}</strong>`;
                   el.resultNote.classList.remove('hidden');
                   const inlineBtn = document.getElementById('vidInlineApiBtn');
                   if (inlineBtn && openProxyModalFn) inlineBtn.addEventListener('click', () => openProxyModalFn('videoApi'));
