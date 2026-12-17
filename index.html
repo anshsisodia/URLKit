@@ -2016,18 +2016,45 @@ https://github.com/nodeca/pako/blob/main/LICENSE
        * shared with outside services.
        */
       async function fetchUrlHtml(targetUrl, onStatus, allowJina = true) {
-        if (onStatus) onStatus('Fetching via URLKit server...');
-        const res = await fetchWithTimeout(
-          `${DEFAULT_VIDEO_API_URL}/fetch?url=${encodeURIComponent(targetUrl)}`,
-          { headers: { 'X-URLKit-Client': '1' } },
-          30000
-        );
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const content = await res.text();
-        if (!content || content.trim().length < 40 || isBotChallengePage(content)) {
-          throw new Error('Page could not be fetched (blocked or empty).');
+        // URLKit server fetches with browser headers, retries with other
+        // profiles, and falls back to the public Wayback copy when a
+        // public page blocks the server. Login/paywall content cannot
+        // be fetched. One automatic retry covers server cold starts.
+        let lastErr = null;
+        for (let attempt = 0; attempt < 2; attempt++) {
+          if (onStatus) onStatus(attempt === 0 ? 'Fetching via URLKit server...' : 'Retrying...');
+          try {
+            const res = await fetchWithTimeout(
+              `${DEFAULT_VIDEO_API_URL}/fetch?reader=1&url=${encodeURIComponent(targetUrl)}`,
+              { headers: { 'X-URLKit-Client': '1' } },
+              45000
+            );
+            if (!res.ok) {
+              let detail = '';
+              try { detail = (await res.json()).detail || ''; } catch (e) {}
+              const err = new Error(detail || `HTTP ${res.status}`);
+              err.status = res.status;
+              throw err;
+            }
+            const content = await res.text();
+            if (!content || content.trim().length < 40 || isBotChallengePage(content)) {
+              throw new Error('This site returned a bot-check or empty page, so its text could not be fetched automatically. Use the "Paste HTML" tab to convert it offline.');
+            }
+            const source = res.headers.get('X-URLKit-Source');
+            return {
+              sourceType: 'html',
+              content,
+              truncated: res.headers.get('X-URLKit-Truncated') === '1',
+              methodLabel: source === 'archive' ? 'HTML (public archive copy)' : 'HTML (URLKit server)',
+            };
+          } catch (err) {
+            lastErr = err;
+            const retryable = !err.status || err.status >= 502;
+            if (!retryable || attempt === 1) throw err;
+            await new Promise(r => setTimeout(r, 1500));
+          }
         }
-        return { sourceType: 'html', content, methodLabel: 'HTML (URLKit server)' };
+        throw lastErr;
       }
 
       // Backward-compatible alias used across tools
@@ -2465,10 +2492,20 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             state.cachedMethodLabel = fetched.methodLabel;
             reprocess();
             saveHistory(normalized, state.cachedTitle);
-            showToast('Text extracted successfully!');
+            if (fetched.truncated) {
+              showToast('Large page — showing the text from the first part.');
+            } else if (el.output.value.trim().length < 120) {
+              el.errorTitle.textContent = 'Only a little text was found';
+              el.errorMsg.textContent = 'This page may load its content with JavaScript or need login. Whatever public text was found is shown below; use the "Paste HTML" tab for the full page.';
+              el.error.classList.remove('hidden');
+            } else {
+              showToast('Text extracted successfully!');
+            }
           } catch (err) {
             el.errorTitle.textContent = 'Could not fetch this website automatically';
-            el.errorMsg.textContent = 'This site may block public CORS proxies or require login. Use the "Paste HTML" tab to convert it offline.';
+            el.errorMsg.textContent = (err && err.message && !/^HTTP \d+$/.test(err.message))
+              ? err.message + ' Use the "Paste HTML" tab to convert it offline.'
+              : 'This site could not be fetched automatically. It may need login or block automated access — only public pages can be fetched. Use the "Paste HTML" tab to convert it offline.';
             el.error.classList.remove('hidden');
           } finally {
             state.isFetching = false;
