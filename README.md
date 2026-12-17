@@ -1,8 +1,8 @@
-# URLKit — Smart URL Tools in One Place
+# URLWorks — Smart URL Tools in One Place
 
 8 free browser-based URL utilities. Zero signup.
 
-**Live demo:** https://anshsisodia.github.io/URLKit/
+**Live demo:** https://urlworks.vercel.app/
 
 ## Tools
 
@@ -17,7 +17,7 @@
 
 ## Privacy — honestly
 
-Most tools (parsing, cleaning, QR generation, formatting) run directly in your browser. When a tool needs to fetch a public webpage, the request goes through a public CORS proxy, and video downloads use an API server. URLKit does not store your links or files.
+Most tools (parsing, cleaning, QR generation, formatting) run directly in your browser. When a tool needs to fetch a public webpage, the request goes through URLWorks' own API server (with a public archive copy as fallback when a site blocks direct fetching). URLWorks does not store your links or files.
 
 ## Run locally
 
