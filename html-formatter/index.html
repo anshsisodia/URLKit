@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src * data: blob:; media-src * blob:; connect-src *; object-src 'none'; base-uri 'self'; form-action 'self'">
   <link rel="icon" type="image/svg+xml" href="https://urlworks.vercel.app/favicon.svg" />
-  <title>HTML Formatter — Free Online Tool | URLWorks</title>
+  <title>HTML Formatter &amp; Beautifier — Format HTML Code Free Online</title>
 
   <!-- Inter & JetBrains Mono Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,6 +48,22 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       }
     })();
   </script>
+
+  <meta name="description" content="Format and beautify HTML code online free. Turn messy markup into clean, indented, readable HTML instantly." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://urlworks.vercel.app/html-formatter/" />
+  <link rel="manifest" href="https://urlworks.vercel.app/manifest.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="URLWorks" />
+  <meta property="og:title" content="HTML Formatter &amp; Beautifier — Format HTML Code Free Online" />
+  <meta property="og:description" content="Format and beautify HTML code online free. Turn messy markup into clean, indented, readable HTML instantly." />
+  <meta property="og:url" content="https://urlworks.vercel.app/html-formatter/" />
+  <meta property="og:image" content="https://urlworks.vercel.app/og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HTML Formatter &amp; Beautifier — Format HTML Code Free Online" />
+  <meta name="twitter:description" content="Format and beautify HTML code online free. Turn messy markup into clean, indented, readable HTML instantly." />
+  <meta name="twitter:image" content="https://urlworks.vercel.app/og-image.svg" />
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "HTML Formatter & Beautifier", "url": "https://urlworks.vercel.app/html-formatter/", "description": "Format and beautify HTML code online free. Turn messy markup into clean, indented, readable HTML instantly.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "URLWorks", "url": "https://urlworks.vercel.app/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I beautify HTML code?", "acceptedAnswer": {"@type": "Answer", "text": "Paste your HTML into the formatter and it re-indents it into clean, readable markup."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every URLWorks tool is completely free, with no sign-up and no watermark."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "URLWorks", "item": "https://urlworks.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "HTML Formatter & Beautifier", "item": "https://urlworks.vercel.app/html-formatter/"}]}]</script>
 </head>
 <body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-indigo-100 selection:text-indigo-900 dark:selection:bg-indigo-900/60 dark:selection:text-indigo-100 transition-colors duration-200 flex flex-col">
 
@@ -3514,7 +3530,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         el.loadSampleHtmlBtn.addEventListener('click', () => {
           el.htmlBaseUrl.value = 'https://example.com';
           el.htmlInput.value = `<!DOCTYPE html><html><head>
-  <meta property="og:image" content="https://placehold.co/1200x630/4f46e5/ffffff?text=URLWorks+OG+Banner" />
 </head><body>
   <div style="background-image: url('https://placehold.co/800x400/0ea5e9/ffffff?text=CSS+Background+Image')"></div>
   <img src="https://placehold.co/600x400/10b981/ffffff?text=Sample+PNG+Photo" alt="Sample" />
@@ -4223,16 +4238,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         sampleBtn.addEventListener('click', () => {
           const sampleHtml = `<!DOCTYPE html><html><head>
             <title>URLWorks — Free Developer & Writer URL Utilities</title>
-            <meta name="description" content="Format and beautify HTML code online free." />
-            <link rel="canonical" href="https://urlworks.vercel.app/html-formatter/" />
             <meta name="robots" content="index, follow" />
-            <meta property="og:title" content="URLWorks — Smart URL Tools in One Place" />
-            <meta property="og:description" content="6 free, privacy-first web utilities that run 100% in your browser with zero signup." />
-            <meta property="og:image" content="https://placehold.co/1200x630/4f46e5/ffffff?text=URLWorks+Smart+URL+Suite" />
-            <meta property="og:site_name" content="URLWorks" />
-            <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="URLWorks — Smart URL Tools" />
-            <meta name="twitter:description" content="Clean text extraction, SEO previews, link harvesting, and QR generation." />
           </head><body></body></html>`;
           setTab('html');
           htmlInput.value = sampleHtml;
